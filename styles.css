@@ -618,6 +618,34 @@ p { margin: 0; }
 }
 .channels a:hover { color: var(--paper); text-decoration: underline; text-underline-offset: 3px; }
 
+.channel-groups {
+  display: grid;
+  gap: 14px;
+  margin-top: 34px;
+  padding-top: 26px;
+  border-top: 1px solid rgba(247, 244, 238, 0.18);
+}
+.channel-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 18px;
+}
+.channel-group__label {
+  flex: 0 0 132px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #8fd3cc;
+}
+.channel-group .channels {
+  flex: 1 1 260px;
+  margin: 0;
+  padding: 0;
+  border-top: 0;
+  gap: 8px 22px;
+}
+
 /* footer */
 .site-footer {
   padding: clamp(30px, 4vw, 48px) 0 clamp(44px, 6vw, 64px);
